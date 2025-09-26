@@ -38,7 +38,7 @@ export default function Home() {
       <header className="px-4 lg:px-6 h-14 flex items-center">
         <a className="flex items-center justify-center" href="#">
           <Logo className="h-6 w-6 text-primary" />
-          <span className="sr-only">CyberSafe Defence</span>
+          <span className="sr-only">iArena Defence</span>
         </a>
       </header>
 

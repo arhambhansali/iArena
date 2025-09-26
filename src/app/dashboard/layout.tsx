@@ -23,7 +23,7 @@ export default function DashboardLayout({
         <SidebarHeader>
           <div className="flex items-center gap-2">
             <Logo className="size-7 text-primary" />
-            <span className="text-lg font-semibold font-headline">CyberSafe</span>
+            <span className="text-lg font-semibold font-headline">iArena</span>
           </div>
         </SidebarHeader>
         <SidebarContent>
